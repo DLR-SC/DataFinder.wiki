@@ -305,4 +305,4 @@ In conjunction with the content of the file ```SCRIPTS``` listed above this mean
  * Both report scripts can import functionalities from ```common.py``` using import statement ```import my_extension.common```.
  * A preference page is added to the user client by directly executing script ```PreferencesPage.py```.
 
-You can automatically package a script collection using the build target [[Package Script Extension]].
+You can automatically package a script collection using the build target [[package_script_extension|Build Targets]].
