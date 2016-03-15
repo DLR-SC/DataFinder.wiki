@@ -1,8 +1,6 @@
 ***
 **UNDER CONSTRUCTION**
 ***
-
-# Welcome to the DataFinder wiki! 
 DataFinder is a lightweight data management application developed in Python that primarily targets the management of huge data accumulations, often encountered in the scientific field. The system is able to handle large amounts of data and can be easily integrated in existing working environments. It can be optimised to fit any situation by embedding scripts.
 
 ## Features
