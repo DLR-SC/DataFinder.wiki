@@ -236,7 +236,7 @@ More examples can be found in the [source code repository](http://bazaar.launchp
 
 In context of the user client two different types of script extensions exist, simple scripts (.py files) and script collections (.tar files). Simple scripts extensions serve most purposes well, but if you want to add a library or configuration dialog to a script you have to use script collection.
 
-#### Simple Scripts=
+#### Simple Scripts
 Simple scripts are just plain python .py files with additional meta data. The meta data helps to display and identify the scripts. Meta data values have to be specified in the comment header of the script as follows:
 
 ```#!python
