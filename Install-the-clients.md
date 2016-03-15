@@ -1,5 +1,3 @@
-## Install Clients
-
 On this page the different installation options of the DataFinder clients are described. After installation you can setup your data repository using the administrative client. The basic steps are explaind in section [Configure your data repository](DataFinderOpenSource/ConfigureDataRepository).
 
 The DataFinder distributions are published on the [SourceForge](https://sourceforge.net/projects/datafinder/) project web site. 
