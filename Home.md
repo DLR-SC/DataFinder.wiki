@@ -25,3 +25,9 @@ DataFinder is a lightweight data management application developed in Python that
 ## Documentation
 * [[User Documentation]]
 * [[Developer Documentation]]
+
+## Publications
+ * [[Talks]]
+ * [[Paper]]
+ * [[Poster]]
+ * [[Thesis]]
