@@ -2,7 +2,7 @@
    * [[Establish required infrastructure]]
    * [[Install the clients]]
    * [[Configure your data repository]]
- * Extend !DataFinder
+ * Extend DataFinder
    * [[Write script extensions]]
    * [[Use script extensions]]
  * Example Extensions:
