@@ -2,7 +2,7 @@ The DataFinder system consists of two clients one handling the tasks related to 
 
 More information on WebDAV and related tools can be obtained from the [WebDAV Resources](http://www.webdav.org/) web site.
 
-# Supported Meta Data Servers
+## Supported Meta Data Servers
 
 Actively tested and supported are the servers:
 * WebDAV -- [Catacomb](http://catacomb.tigris.org/) (open source)
@@ -14,5 +14,5 @@ Actively tested and supported are the servers:
 For real project scenarios the best choice is the Catacomb WebDAV server which implements additional
 WebDAV specification (e.g. searching, access control) which in-turn are required for corresponding functionality of the !DataFinder clients. 
 
-# Quick Start
+## Quick Start
 * [[WebDAV XAMPP]]
