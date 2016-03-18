@@ -1,5 +1,3 @@
-# Build Target Overview
-
 To call a specific build target switch to project root directory and call the build script `setup.py` as shown here:
 ```
 python setup.py [-GLOBAL OPTIONS] <BUILD TARGET NAME> [-BUILD TARGET OPTIONS]
@@ -14,7 +12,7 @@ Build target specific and global options can also be changed in the according co
 <OPTION1>=<OPTIONVALUE1>
 <OPTION2>=<OPTIONVALUE2>
 ```
-The required build tools are listed [[Required Libraries and Tools|here]].
+The required build tools are listed [[here|Required Libraries and Tools]].
 
 The following table shows the available build targets. Paths to command line tools should be directly changed in `setup.cfg`. Results are put below the temporary created `build` directory.
 
