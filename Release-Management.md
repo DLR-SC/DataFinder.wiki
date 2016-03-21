@@ -15,16 +15,13 @@ At least all major and minor releases should be planned. For release planning th
 
 If you want to add a new release, you should perform the following steps:
  * [Add a new milestone](https://github.com/DLR-SC/DataFinder/milestones) and specify at least **a name, the expected release date, and a short description**.
- * Use the following milestone name template:
- ```
- DataFinder RELEASE_NUMBER
- ```
+ * Use the following milestone name template: `DataFinder RELEASE_NUMBER`
 
 ## Release Creation
  * **Preparation:**
   * All issues of the specific milestone are fixed / implemented.
   * Documentation is updated:
-    * Update the files [CHANGES.txt](https://github.com/DLR-SC/DataFinder/blob/master/CHANGES.txt), [README.txt](https://github.com/DLR-SC/DataFinder/blob/master/README.txt), and [AUTHORS.txt](https://github.com/DLR-SC/DataFinder/blob/master/AUTHORS.txt]].
+    * Update the files [CHANGES.txt](https://github.com/DLR-SC/DataFinder/blob/master/CHANGES.txt), [README.txt](https://github.com/DLR-SC/DataFinder/blob/master/README.txt), and [AUTHORS.txt](https://github.com/DLR-SC/DataFinder/blob/master/AUTHORS.txt).
     * Update all required Wiki resources.
   * All tests are successfully performed using the latest SNAPSHOT release:
    * Perform tests for all supported operating systems (see [[operating systems for which a build job exists|Continuous Integration]]).
@@ -33,7 +30,7 @@ If you want to add a new release, you should perform the following steps:
 
 
  * **Release creation:**
-  * Connect to the[Continuous Integration system](https://ci.sc.dlr.de/jenkins/view/DataFinder/) (DLR-internal only). Perform a release build for every supported operating system.
+  * Connect to the [Continuous Integration system](https://ci.sc.dlr.de/jenkins/view/DataFinder/) (DLR-internal only). Perform a release build for every supported operating system.
    * Make sure your are logged in and have sufficient privileges.
    * Create a release for every Nightly Build using the release button.
     * Release options:
