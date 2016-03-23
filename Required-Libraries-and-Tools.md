@@ -4,21 +4,19 @@ To run and develop the DataFinder the following packages are required:
 
 Name |Version |Comment |Ubuntu Package |PyPI Package 
 -----|--------|--------|---------------|------------
-[Python](http://www.python.org/download/) |2.6.4 | |python-all | 
-[[Qt 3|Gui Entwicklung mit Qt 3]] |3.3.8 | Only required for the administration GUI.|(automatic install of PyQt3) | 
-[[Qt 4|Gui Entwicklung mit QT 4]] |4.6 | Only required for the data management GUI.|(automatic install of PyQt4) | 
+[Python](http://www.python.org/download/) |>= 2.6.4 | |python-all | 
 [PyQt 3](http://www.riverbankcomputing.co.uk/pyqt/) |3.18.1 | Only required for the administration GUI. |pyqt-tools | 
-[PyQt 4](http://www.riverbankcomputing.co.uk/software/pyqt/download) |4. 7 | Only required for the data management GUI. |pyqt4-dev-tools, python-qt4 | 
-[SIP](http://www.riverbankcomputing.co.uk/pyqt/) |4.10 | Only required for both GUIs. |python-sip4 | 
+[PyQt 4](http://www.riverbankcomputing.co.uk/software/pyqt/download) |>=4.7 | Only required for the data management GUI. |pyqt4-dev-tools, python-qt4 | 
+[SIP](http://www.riverbankcomputing.co.uk/pyqt/) |4.10 | Only required if you install from source. |python-sip4 | 
 [Pyparsing](http://pypi.python.org/pypi/pyparsing/) |1.5.2 |For parsing expressions in the `search_support` module. |python-pyparsing |pyparsing
-[PyWin32](http://sourceforge.net/projects/pywin32/files/pywin32/Build%20214/pywin32-214.win32-py2.6.exe/download) |214 | Python for Windows extensions. Only needed for use on Windows (win32). |- | - 
+[PyWin32](http://sourceforge.net/projects/pywin32/files/pywin32/Build%20214/pywin32-214.win32-py2.6.exe/download) |214 | Python for Windows extensions. Only required for Windows (win32). |- | - 
 
 ## Persistence Dependencies
 At least the WebDAV or Subversion bindings are required. 
 
 Name |Version |Comment | PyPI Package |Ubuntu Package 
 -----|--------|--------|---------------|------------
-[Python WebDAV Library](http://sourceforge.net/projects/pythonwebdavlib/) |0.3.0 |Contains the WebDAV bindings. | |pythonwebdavlib 
+[Python WebDAV Library](https://github.com/DLR-SC/python-webdav-lib) |0.4.1 |Contains the WebDAV bindings. |python_webdav_library |pythonwebdavlib 
 [pysvn](http://pysvn.tigris.org/project_downloads.html) | 1.7.2 | Bindings to Subversion (SVN). | python-svn | 
 [PyLucene](http://lucene.apache.org/pylucene/) | 3.3 | Python extension for accessing Java Lucene. | - | - 
 [pysolr](https://github.com/toastdriven/pysolr) | 3.0.6 | Python client for Apache Solr. | pysolr | - 
@@ -34,7 +32,7 @@ Name |Version |Comment | PyPI Package |Ubuntu Package
 [coverage.py](http://nedbatchelder.com/code/coverage) | 3.4 | Creates coverage report. | | coverage 
 [pylint](https://pypi.python.org/pypi/pylint)* |0.21.1 | Coding style checker. |pylint |pylint |
 [epydoc](http://epydoc.sourceforge.net/) | 3.0.1 | Creates the developer documentation. | epydoc |python-epydoc 
-[bbfreeze](http://pypi.python.org/pypi/bbfreeze/) |0.96.5 |This module is needed for making a binary distribution under Windows/Linux. | bbfreeze | bbfreeze 
+[bbfreeze](http://pypi.python.org/pypi/bbfreeze/) |0.96.5 |This module is needed for making a binary distribution under Windows/Linux. Installation via `pip install bbfreeze` possible. | | bbfreeze 
 [NSIS-Installer](http://nsis.sourceforge.net/Download) |2.41 | Used on Windows to create an installer. | | 
 
 \* To make pylint work you have to adapt the required astng module of logilab. Further details can be found [here](http://www.riverbankcomputing.com/pipermail/pyqt/2009-July/023828.html). You should change the following in ```logilab/astng/builder.py```:
@@ -58,4 +56,3 @@ The PyPI packages can be installed through `pip`. To install the `generateDS` pa
 ```
 $ pip install generateDS==1.20g
 ```
-
