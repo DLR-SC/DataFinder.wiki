@@ -32,7 +32,7 @@ Name |Version |Comment | PyPI Package |Ubuntu Package
 [coverage.py](http://nedbatchelder.com/code/coverage) | 3.4 | Creates coverage report. | | coverage 
 [pylint](https://pypi.python.org/pypi/pylint)* |0.21.1 | Coding style checker. |pylint |pylint |
 [epydoc](http://epydoc.sourceforge.net/) | 3.0.1 | Creates the developer documentation. | epydoc |python-epydoc 
-[bbfreeze](http://pypi.python.org/pypi/bbfreeze/) |0.96.5 |This module is needed for making a binary distribution under Windows/Linux. Installation via `pip install bbfreeze` possible. | | bbfreeze 
+[bbfreeze](http://pypi.python.org/pypi/bbfreeze/) |0.96.5 |This module is needed for making a binary distribution under Windows/Linux. |bbfreeze | bbfreeze 
 [NSIS-Installer](http://nsis.sourceforge.net/Download) |2.41 | Used on Windows to create an installer. | | 
 
 \* To make pylint work you have to adapt the required astng module of logilab. Further details can be found [here](http://www.riverbankcomputing.com/pipermail/pyqt/2009-July/023828.html). You should change the following in ```logilab/astng/builder.py```:
