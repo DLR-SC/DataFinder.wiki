@@ -29,7 +29,7 @@ Name |Version |Comment | PyPI Package |Ubuntu Package
 ## Build Tools
 Name |Version |Comment | PyPI Package |Ubuntu Package 
 -----|--------|--------|---------------|------------
-[generateDS](http://www.rexx.com/~dkuhlman/generateDS.html#download) or [on PyPI](http://pypi.python.org/pypi/generateDS/) |== 1.20g |Generates Python data structures (e. g. class definitions) from an XML schema. MAKE SURE THAT USE VERSION 1.20g!!! Other versions might cause parsing errors!| |generateDS 
+[generateDS](http://www.rexx.com/~dkuhlman/generateDS.html#download) |== 1.20g |Generates Python data structures (e. g. class definitions) from an XML schema. MAKE SURE THAT USE VERSION 1.20g!!! Other versions might cause parsing errors!| [generateDS](http://pypi.python.org/pypi/generateDS/) |generateDS 
 [nose](http://code.google.com/p/python-nose/) | 0.11.1 | Runs the unit tests. | nose |python-nose 
 [coverage.py](http://nedbatchelder.com/code/coverage) | 3.4 | Creates coverage report. | | coverage 
 [pylint](https://pypi.python.org/pypi/pylint)* |0.21.1 | Coding style checker. |pylint |pylint |
