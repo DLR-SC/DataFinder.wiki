@@ -17,7 +17,7 @@ At least the WebDAV or Subversion bindings are required.
 Name |Version |Comment | PyPI Package |Ubuntu Package 
 -----|--------|--------|---------------|------------
 [Python WebDAV Library](https://github.com/DLR-SC/python-webdav-lib) |0.4.1 |Contains the WebDAV bindings. |python_webdav_library |pythonwebdavlib 
-[pysvn](http://pysvn.tigris.org/project_downloads.html) | 1.7.2 | Bindings to Subversion (SVN). | python-svn | 
+[pysvn](http://pysvn.tigris.org/project_downloads.html) | 1.7.2 | Bindings to Subversion (SVN). | - | 
 [PyLucene](http://lucene.apache.org/pylucene/) | 3.3 | Python extension for accessing Java Lucene. | - | - 
 [pysolr](https://github.com/toastdriven/pysolr) | 3.0.6 | Python client for Apache Solr. | pysolr | - 
 [Python-LDAP-Modul](http://pypi.python.org/pypi/python-ldap/) |2.3.10 |LDAP access. Only required for authentication against / searching a LDAP repository. |python-ldap |python-ldap 
