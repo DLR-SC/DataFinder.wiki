@@ -1,6 +1,4 @@
-In general, the Style Guide bases on the [[General Style Guide for Python projects|https://wiki.sistec.dlr.de/SoftwareProjectManual/PythonProject/StyleGuide]].
-
-However, there are some (historically caused) specifics:
+In general, we orientate on [PEP8](https://www.python.org/dev/peps/pep-0008/). However, there are some (historically caused) specifics:
  * Minimum Version: CPython 2.6.
  * We use the documentation tool **epydoc**. Thus, use the [epydoc](http://epydoc.sourceforge.net/manual-epytext.html) JavaDoc mark-up style for documentation strings.
  * Different naming rules:  
