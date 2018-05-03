@@ -5,9 +5,9 @@ To run and develop the DataFinder the following packages are required:
 Name |Version |Comment |Ubuntu Package |PyPI Package 
 -----|--------|--------|---------------|------------
 [Python](http://www.python.org/download/) |>= 2.6.4 | |python-all | 
-[PyQt 3](http://www.riverbankcomputing.co.uk/pyqt/) |3.18.1 | Only required for the administration GUI. |pyqt-tools | 
+[PyQt 3](http://www.riverbankcomputing.co.uk/pyqt/) |3.18.1 | Only required for the administration GUI. | ~pyqt-tools~| 
 [PyQt 4](http://www.riverbankcomputing.co.uk/software/pyqt/download) |>=4.7 | Only required for the data management GUI. |pyqt4-dev-tools, python-qt4 | 
-[SIP](http://www.riverbankcomputing.co.uk/pyqt/) |4.10 | Only required if you install from source. |python-sip4 | 
+[SIP](https://www.riverbankcomputing.com/software/sip/download) |4.10 | Only required if you install from source. | ~python-sip4~ | SIP
 [Pyparsing](http://pypi.python.org/pypi/pyparsing/) |1.5.2 |For parsing expressions in the `search_support` module. |python-pyparsing |pyparsing
 [PyWin32](http://sourceforge.net/projects/pywin32/files/pywin32/Build%20214/pywin32-214.win32-py2.6.exe/download) |214 | Python for Windows extensions. Only required for Windows (win32). |- | - 
 
@@ -16,8 +16,8 @@ At least the WebDAV or Subversion bindings are required.
 
 Name |Version |Comment | PyPI Package |Ubuntu Package 
 -----|--------|--------|---------------|------------
-[Python WebDAV Library](https://github.com/DLR-SC/python-webdav-lib) |0.4.1 |Contains the WebDAV bindings. |python_webdav_library |pythonwebdavlib 
-[pysvn](http://pysvn.tigris.org/project_downloads.html) | 1.7.2 | Bindings to Subversion (SVN). | - | 
+[Python WebDAV Library](https://github.com/DLR-SC/python-webdav-lib) |0.4.1 |Contains the WebDAV bindings. |python_webdav_library |python-webdav 
+[pysvn](http://pysvn.tigris.org/project_downloads.html) | 1.7.2 | Bindings to Subversion (SVN). | - | python-svn
 [PyLucene](http://lucene.apache.org/pylucene/) | 3.3 | Python extension for accessing Java Lucene. | - | - 
 [pysolr](https://github.com/toastdriven/pysolr) | 3.0.6 | Python client for Apache Solr. | pysolr | - 
 [Python-LDAP-Modul](http://pypi.python.org/pypi/python-ldap/) |2.3.10 |LDAP access. Only required for authentication against / searching a LDAP repository. |python-ldap |python-ldap 
