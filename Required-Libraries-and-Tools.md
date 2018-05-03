@@ -2,12 +2,14 @@ To run and develop the DataFinder the following packages are required:
 
 ## Core Dependencies 
 
+For Windows you need to install [MinGW](http://www.mingw.org/) if you want to build PyQt and SIP from source. Read the installation instructions for Windows from SIP and PyQt for more details.
+
 Name |Version |Comment |Ubuntu Package |PyPI Package 
 -----|--------|--------|---------------|------------
 [Python](http://www.python.org/download/) |>= 2.6.4 | |python-all | 
+[SIP](https://www.riverbankcomputing.com/software/sip/download) |4.10 | Only required if you install from source. | ~python-sip4~ | SIP
 [PyQt 3](http://www.riverbankcomputing.co.uk/pyqt/) |3.18.1 | Only required for the administration GUI. | ~pyqt-tools~| 
 [PyQt 4](http://www.riverbankcomputing.co.uk/software/pyqt/download) |>=4.7 | Only required for the data management GUI. |pyqt4-dev-tools, python-qt4 | 
-[SIP](https://www.riverbankcomputing.com/software/sip/download) |4.10 | Only required if you install from source. | ~python-sip4~ | SIP
 [Pyparsing](http://pypi.python.org/pypi/pyparsing/) |1.5.2 |For parsing expressions in the `search_support` module. |python-pyparsing |pyparsing
 [PyWin32](http://sourceforge.net/projects/pywin32/files/pywin32/Build%20214/pywin32-214.win32-py2.6.exe/download) |214 | Python for Windows extensions. Only required for Windows (win32). |- | - 
 
