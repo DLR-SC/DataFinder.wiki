@@ -10,13 +10,14 @@ The source distribution allows the platform-independent usage of the DataFinder 
 
 Name |Version |Remarks |PyPI Package Name 
 -----|--------|--------|-----------------
-[Python Interpreter](http://www.python.org/download/releases/2.6.5/) |2.6.5 | | 
+[Python Interpreter](http://www.python.org/download/releases/2.6.5/) |2.6.5 | Must be 32-bit, also the other packages. Can be the newest version of 2.x, e. g. 2.7.11.| 
 [setuptools](http://pypi.python.org/pypi/setuptools)|0.6.c11| Is only required if you want to simplify installation of dependencies using easy_install. | setuptools 
+[pip](https://pypi.org/project/pip/)|9.0.1| Is only required if you want to simplify installation using pip (recommended). To upgrade from an older version: `python -m pip install --upgrade pip`| 
 [PyQt 3](http://www.riverbankcomputing.co.uk/software/pyqt/download3) |PyQt3.18, SIP4.10, Qt 3.3.8 | Required by the administrative client only. Make sure to use identical versions of SIP for both PyQt3 and PyQt4. | 
 [PyQt 4](http://www.riverbankcomputing.co.uk/software/pyqt/download) |PyQt4.7.3, SIP4.10, Qt4.6.2 | Required by the user client only. Make sure to use identical versions of SIP for both PyQt3 and PyQt4.| 
 [Pyparsing](http://sourceforge.net/projects/pyparsing/) |1.5.2 | Required by the user client only. |pyparsing 
 [Python WebDAV Library](https://launchpad.net/python-webdav-lib) |0.3.1 | Do not confuse with `PyWebDAV` (on PyPI) or `python-webdav` (Debian/Ubuntu)|Python_WebDAV_Library 
-[PyWin32](http://sourceforge.net/projects/pywin32/files/pywin32/) |214 |Required on Windows operating systems only. | pywin32
+[PyWin32](http://sourceforge.net/projects/pywin32/files/pywin32/) |214 |Required on Windows operating systems only. Download from  (e.g.) [here](https://www.lfd.uci.edu/%7Egohlke/pythonlibs/#pywin32), install: `pip install pywin32-221-cp27-cp27m-win32.whl`. You may have to manually copy `pywintypes27.dll` to the pywin system directory (e. g. `C:\Python27\Lib\site-packages\pywin32_system32`, see the related [stackoverflow question](https://stackoverflow.com/questions/25254285/pyinstaller-importerror-no-system-module-pywintypes-pywintypes27-dll)).| pywin32
 [Paramiko](http://www.lag.net/paramiko/) |1.7.6 | Required for Tivoli Storage Manager data store access of the user client only. |paramiko 
 
 To build the DataFinder clients follow these instructions:
