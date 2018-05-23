@@ -3,6 +3,7 @@ To run and develop the DataFinder the following packages are required:
 ## Core Dependencies 
 
 For Windows you need to install [MinGW](http://www.mingw.org/) if you want to build PyQt and SIP from source. Read the installation instructions for Windows from SIP and PyQt for more details.
+
 RECOMMENDATION: Don't go throught the trouble to install SIP and PyQt4 from source, but use the [PyQt4 installer](https://sourceforge.net/projects/pyqt/files/PyQt4/PyQt-4.11.4/PyQt4-4.11.4-gpl-Py2.7-Qt4.8.7-x32.exe/download
 ) instead.
 
